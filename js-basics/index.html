@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UIIA App</title>
+    <style>
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        width: 100vw;
+        height: 100vh;
+        background: #130f0f;
+        overflow: hidden;
+      }
+      .main-frame {
+        width: 100vw;
+        height: 100vh;
+        position: relative;
+        background: #130f0f;
+        overflow: hidden;
+      }
+      .title-bar {
+        width: 28.6%;
+        height: 13.5%;
+        padding-left: 2.4%;
+        padding-right: 2.4%;
+
+        position: absolute;
+        top: 74.2%;
+        left: 50%;
+        transform: translateX(-50%); /* Center horizontally */
+
+        background: linear-gradient(
+          0deg,
+          rgba(43, 95, 8, 0.95) 0%,
+          rgba(43, 95, 8, 0.95) 100%
+        );
+        
+        border-radius: 4.1vw;
+        display: inline-flex;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 0.7%;
+      }
+
+      .button {
+        left: 5.4%;
+        top: 11.6%;
+        position: absolute;
+        color: white;
+        background-color: transparent;
+        font-size: 4.1vw;
+        font-family: Roboto, Arial, sans-serif;
+        font-weight: 700;
+        word-wrap: break-word;
+      }
+      .title-img {
+        width: 8.3%;
+
+       
+        height: auto;
+        top: 30%;
+        left: 80%;
+        position: absolute;
+        border-radius: 9999px;
+      }
+      .bg-text1 {
+        background-image: url("catbackground.jpg");
+        background-size: cover; /* Fill the letters */
+        background-position: center; /* Center the image */
+        background-repeat: no-repeat; /* Don't tile the image */
+
+        color: transparent; /* Make text see-through */
+        -webkit-background-clip: text; /* Clip background to text (Safari/Chrome) */
+        background-clip: text; /* Clip background to text (Standard) */
+
+        font-size: 400px;
+        font-family: Roboto, Arial, sans-serif;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      /* .bg-text2 {
+        left: -87.5%;
+        top: 32.8%;
+        position: absolute;
+        background-image: "catbackground.jpg";
+        font-size: 27.8vw;
+        font-family: Roboto, Arial, sans-serif;
+        font-weight: 700;
+        word-wrap: break-word;
+      }
+      .bg-text3 {
+        left: 20.6%;
+        top: 32.1%;
+        position: absolute;
+        background-image: "catbackground.jpg";
+        font-size: 27.8vw;
+        font-family: Roboto, Arial, sans-serif;
+        font-weight: 700;
+        word-wrap: break-word;
+      } */
+      .video {
+        width: 55.8%;
+        height: 44.9%;
+        left: 24%;
+        top: 12%;
+        position: absolute;
+        background: transparent;
+        box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+        border: 0.14vw black solid;
+        src: url("UIIA.webm");
+      }
+    </style>
+    <link
+      href="https://fonts.googleapis.com/css?family=Roboto:700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="main-frame">
+      <button class="title-bar">
+        <span class="button" id = mybtn>Click Me</span>
+        <span>
+          <img src="component.jpg" alt="Icon" class="title-img" />
+        </span>
+      </button>
+      <div class="bg-text1">U I I I I A U I I</div>
+      <!-- <div class="bg-text2">U I I I I A U I I</div>
+      <div class="bg-text3">U I I I I A U I I</div> -->
+      <video id="myVideo" class="video">
+        <source src="UIIA.webm" type="video/webm" />
+        Your browser does not support the video tag.
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
